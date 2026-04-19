@@ -45,7 +45,7 @@ def count_vowels(s):
 a="jayasudha thiyagarajan"
 print(count_vowels(a))
 
-#5.
+#6.
 def count_even_odd(arr):
     even=[]
     odd=[]
@@ -57,15 +57,63 @@ def count_even_odd(arr):
     return even,odd
 a=[2,4,5,7]
 print(count_even_odd(a))
+
+#7.
+def unique_elements(arr1, arr2):
+    result = []
+    for x in arr1:
+        if x not in arr2:
+            result.append(x)
+    for x in arr2:
+        if x not in arr1:
+            result.append(x)
+    return result
+arry1=[2,24,43,1,0]
+arry2=[2,42,5,2,3]
+print(unique_elements(arry1,arry2))
+
+#8.
+def find_min_max(arr):
+    min_val = max_val = arr[0]
+    for x in arr[1:]:
+        if x < min_val:
+            min_val = x
+        elif x > max_val:
+            max_val = x
+    return min_val, max_val
+a=[23,434,5,28,12,2,2,0,1,2,2]
+print(find_min_max(a))
+
+#9.
+def intersection(arr1, arr2):
+    result = []
+    temp = arr2.copy()
+    for x in arr1:
+        if x in temp:
+            result.append(x)
+            temp.remove(x)
+    return result
+arry1=[5,2333,34,9]
+arry2=[83,43,21,9]
+print(intersection(arry1,arry2))
+
+#10.
+def find_min_max(arr):
+    min_val = max_val = arr[0]
+    for x in arr[1:]:
+        if x < min_val:
+            min_val = x
+        elif x > max_val:
+            max_val = x
+    return min_val, max_val
+arry=[]
+n=int(input("ENTER YOUR TOTAL NO OF ELEMENTS: "))
+for i in range(n):
+    num=int(input("ENTER YOUR LIST ELEMENT VALUES: "))
+    arry.append(num)
+print(find_min_max(arry))
+
 '''
-
-
-
-
-
-
-
-
 
 
 
